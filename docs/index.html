@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101d22">
+  <title>Для Тані ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="snow" aria-hidden="true"></div>
+  <div class="corner corner-top">✳ &nbsp; A LITTLE WINTER NOTE &nbsp; ✳</div>
+  <div class="corner corner-bottom">MADE WITH LOVE &nbsp; · &nbsp; 06.12</div>
+
+  <main>
+    <section class="panel login-panel" id="login-panel">
+      <div class="ornament" aria-hidden="true">✳</div>
+      <p class="eyebrow">A LITTLE SOMETHING JUST FOR YOU</p>
+      <h1>Привіт,<br><em>Таню.</em></h1>
+      <p class="intro">Тут для тебе є маленька зимова історія.<br>Але спочатку — наш секретний вхід.</p>
+      <form id="login-form">
+        <label for="username">ТВОЄ ІМʼЯ</label>
+        <input id="username" name="username" type="text" autocomplete="username" placeholder="Як тебе звати?" required>
+        <label for="password">СЕКРЕТНЕ СЛОВО</label>
+        <input id="password" name="password" type="password" autocomplete="current-password" placeholder="Тільки для тебе" required>
+        <button type="submit" id="login-button">Відкрити лист <span aria-hidden="true">↗</span></button>
+        <p class="message" id="login-message" role="status"></p>
+      </form>
+      <div class="tiny-heart">♡</div>
+    </section>
+
+    <section class="panel gift-panel" id="gift-panel" hidden>
+      <div class="ornament" aria-hidden="true">✳</div>
+      <p class="eyebrow">06 ГРУДНЯ &nbsp;·&nbsp; ЛИСТ ДЛЯ ТЕБЕ</p>
+      <div class="rule"><span>✦</span></div>
+      <p class="dear">Дорога Таню,</p>
+      <h1>У мене є<br>одне <em>питання...</em></h1>
+      <p class="question">Що ти хочеш на Миколая?</p>
+      <p class="hint">Можеш загадати що завгодно. Я уважно читаю кожне слово ♡</p>
+      <form id="answer-form" action="https://formspree.io/f/xvkaepek" method="POST">
+        <label class="sr-only" for="answer">Твоя відповідь</label>
+        <textarea id="answer" name="answer" placeholder="Напиши своє бажання тут..." maxlength="1000" required></textarea>
+        <button type="submit" id="answer-button">Надіслати бажання <span aria-hidden="true">↗</span></button>
+        <p class="message" id="answer-message" role="status"></p>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
