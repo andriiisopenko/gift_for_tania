@@ -7,7 +7,7 @@ document.querySelector('#login-form').addEventListener('submit', event => {
   const password = document.querySelector('#password').value;
 
   if (username !== 'tania' || password !== 'tania') {
-    document.querySelector('#login-message').textContent = 'Спробуй ще раз ♡';
+    document.querySelector('#login-message').textContent = 'Incorrect username or password.';
     return;
   }
 
@@ -31,13 +31,13 @@ document.querySelector('#answer-form').addEventListener('submit', async event =>
       headers: { Accept: 'application/json' }
     });
     if (!response.ok) throw new Error(response.status === 429
-      ? 'Зачекай трохи й спробуй ще раз.'
-      : 'Не вдалося надіслати. Спробуй ще раз.');
+      ? 'Please wait a moment and try again.'
+      : 'Could not send your answer. Please try again.');
 
     form.reset();
-    message.textContent = 'Твоє бажання вже у мене. Дякую, Таню ♡';
+    message.textContent = 'Your answer has been sent.';
   } catch (error) {
-    message.textContent = error.message || 'Не вдалося надіслати. Спробуй ще раз.';
+    message.textContent = error.message || 'Could not send your answer. Please try again.';
   } finally {
     button.disabled = false;
   }
